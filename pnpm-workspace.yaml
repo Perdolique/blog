@@ -4,13 +4,7 @@ allowBuilds:
   workerd: false
 minimumReleaseAgeExcludePrune: true
 minimumReleaseAgeExclude:
-  - '@cyberalien/svg-utils@1.2.21'
-  - astro@7.4.11
-  - miniflare@5.20261110.1-beta
-  - wrangler@4.160.1
-  - '@astrojs/internal-helpers@0.13.2'
-  - '@astrojs/markdown-satteri@0.4.9'
-  - '@astrojs/mdx@8.1.5'
-  - '@astrojs/runtime@0.1.1'
-  - '@astrojs/vite-plugin-astro@0.1.2'
+  - miniflare@5.20261203.0-beta
+  - wrangler@4.171.1
+  - '@cloudflare/workers-utils@0.62.0'
 saveExact: true
